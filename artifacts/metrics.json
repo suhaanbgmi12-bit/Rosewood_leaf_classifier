@@ -1,0 +1,31 @@
+{
+  "dataset_counts": {
+    "healthy": 9,
+    "unhealthy": 41
+  },
+  "backbone": "resnet18",
+  "n_splits": 5,
+  "oof_accuracy": 1.0,
+  "oof_balanced_accuracy": 1.0,
+  "fold_balanced_accuracies": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      9,
+      0
+    ],
+    [
+      0,
+      41
+    ]
+  ],
+  "class_names": [
+    "healthy",
+    "unhealthy"
+  ]
+}
